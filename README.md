@@ -1,4 +1,4 @@
-# Agile-Team-Project.
+# Agile-Team-Project. 
 # Fake News Detection System
 
 ## Project Description
