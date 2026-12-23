@@ -8,9 +8,10 @@ Machine Learning and to understand team
 collaboration and version control.
 
 ## Team Members
-- Student A
-- Student B
-- Student C
+- vedashri sonar 
+- Tanuja hire
+- sakshi suryawanshi 
+- ankita pawar 
 
 ## Tools Used
 - GitHub
